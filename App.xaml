@@ -1,0 +1,13 @@
+﻿<Application x:Class="CondensateDispatcher.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:CondensateDispatcher"
+             StartupUri="Views/MainWindow.xaml">
+    <Application.Resources>
+        <local:BooleanToVisibilityConverter x:Key="BooleanToVisibilityConverter"/>
+        <local:StringToVisibilityConverter x:Key="StringToVisibilityConverter"/>
+        <local:PercentageToHeightConverter x:Key="PercentageToHeightConverter"/>
+        <local:GreaterThanConverter x:Key="GreaterThanConverter"/>
+        <local:PercentageToColorConverter x:Key="PercentageToColorConverter"/>
+    </Application.Resources>
+</Application>
